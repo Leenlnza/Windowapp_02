@@ -1,0 +1,16 @@
+D:\testtt\Winapp_02\Winapp_02\bin\Debug\net10.0-windows\Winapp_02.exe
+D:\testtt\Winapp_02\Winapp_02\bin\Debug\net10.0-windows\Winapp_02.deps.json
+D:\testtt\Winapp_02\Winapp_02\bin\Debug\net10.0-windows\Winapp_02.runtimeconfig.json
+D:\testtt\Winapp_02\Winapp_02\bin\Debug\net10.0-windows\Winapp_02.dll
+D:\testtt\Winapp_02\Winapp_02\bin\Debug\net10.0-windows\Winapp_02.pdb
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\Winapp_02.Form1.resources
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\Winapp_02.csproj.GenerateResource.cache
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\Winapp_02.GeneratedMSBuildEditorConfig.editorconfig
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\Winapp_02.AssemblyInfoInputs.cache
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\Winapp_02.AssemblyInfo.cs
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\Winapp_02.csproj.CoreCompileInputs.cache
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\Winapp_02.dll
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\refint\Winapp_02.dll
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\Winapp_02.pdb
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\Winapp_02.genruntimeconfig.cache
+D:\testtt\Winapp_02\Winapp_02\obj\Debug\net10.0-windows\ref\Winapp_02.dll
